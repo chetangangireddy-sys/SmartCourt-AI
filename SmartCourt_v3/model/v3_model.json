@@ -1,0 +1,174 @@
+{
+  "name": "SmartCourt v3 Pure-Pose Browser Ensemble",
+  "version": "3.0.0",
+  "labels": [
+    "backhand",
+    "backhand2hands",
+    "backhand_slice",
+    "backhand_volley",
+    "flat_service",
+    "forehand_flat",
+    "forehand_openstands",
+    "forehand_slice",
+    "forehand_volley",
+    "kick_service",
+    "slice_service",
+    "smash"
+  ],
+  "joints": [
+    0,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "body_inds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "kernel_weights": [
+    0.3,
+    0.7
+  ],
+  "gamma": 2.0,
+  "blend": [
+    0.15,
+    0.35,
+    0.5
+  ],
+  "desc_dist_scale": 576.8348694378292,
+  "bio_dist_scale": 203.49317620356237,
+  "shapes": {
+    "old_mean": [
+      208
+    ],
+    "old_scale": [
+      208
+    ],
+    "old_k0": [
+      3,
+      208,
+      72
+    ],
+    "old_b0": [
+      72
+    ],
+    "old_k1": [
+      3,
+      72,
+      72
+    ],
+    "old_b1": [
+      72
+    ],
+    "old_k2": [
+      3,
+      72,
+      72
+    ],
+    "old_b2": [
+      72
+    ],
+    "old_out": [
+      288,
+      12
+    ],
+    "old_bout": [
+      12
+    ],
+    "new_mean": [
+      195
+    ],
+    "new_scale": [
+      195
+    ],
+    "new_k0": [
+      3,
+      195,
+      64
+    ],
+    "new_b0": [
+      64
+    ],
+    "new_k1": [
+      3,
+      64,
+      64
+    ],
+    "new_b1": [
+      64
+    ],
+    "new_k2": [
+      3,
+      64,
+      64
+    ],
+    "new_b2": [
+      64
+    ],
+    "new_out": [
+      256,
+      12
+    ],
+    "new_bout": [
+      12
+    ],
+    "desc_center": [
+      1560
+    ],
+    "desc_proj": [
+      1560,
+      140
+    ],
+    "desc_refs": [
+      1332,
+      140
+    ],
+    "bio_center": [
+      187
+    ],
+    "bio_proj": [
+      187,
+      100
+    ],
+    "bio_refs": [
+      1332,
+      100
+    ],
+    "coef": [
+      1332,
+      12
+    ]
+  },
+  "weights_sha256": "c76205af7351854106c024166a2a0cd3e8f842267f5bb9cc60249acceeeea54e",
+  "weights_bytes": 2881300
+}

@@ -1,0 +1,1178 @@
+[
+  {
+    "path": "VIDEO_RGB/backhand/p13_backhand_s1.avi",
+    "participant": 13,
+    "label": "backhand",
+    "git_blob_sha": "ffe768d7df4dbee59461e2f0305116613bc2a603",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p17_backhand_s1.avi",
+    "participant": 17,
+    "label": "backhand",
+    "git_blob_sha": "81585dd291f40a39f1ea7e02889c4da98ce9aa9b",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p1_backhand_s1.avi",
+    "participant": 1,
+    "label": "backhand",
+    "git_blob_sha": "f1f4ffc10acc37a89b241b0bc425ebead94a1e09",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p21_backhand_s1.avi",
+    "participant": 21,
+    "label": "backhand",
+    "git_blob_sha": "20257eb694f995c19754e78a595bcb3043fda6de",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p25_backhand_s1.avi",
+    "participant": 25,
+    "label": "backhand",
+    "git_blob_sha": "806a2a7ccdda34c501167a07dd93891170acec89",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p29_backhand_s1.avi",
+    "participant": 29,
+    "label": "backhand",
+    "git_blob_sha": "1d5c9ae83cb3fac4e8710a23d42deec148baa082",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p33_backhand_s1.avi",
+    "participant": 33,
+    "label": "backhand",
+    "git_blob_sha": "ea1386682003bbd232cd54bdbe4044f7059eff39",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p37_backhand_s1.avi",
+    "participant": 37,
+    "label": "backhand",
+    "git_blob_sha": "b0f933044f5cd9f3752a6528b1dfb5aba07b2549",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p41_backhand_s1.avi",
+    "participant": 41,
+    "label": "backhand",
+    "git_blob_sha": "c6bb6c6d813ee87e2ab0aba9078c8c87e2fa3251",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p45_backhand_s1.avi",
+    "participant": 45,
+    "label": "backhand",
+    "git_blob_sha": "12545f6e22af27d50002d4c7357914fcca55b345",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p49_backhand_s1.avi",
+    "participant": 49,
+    "label": "backhand",
+    "git_blob_sha": "efc56429305a4e877c9fb479521239149f3648cf",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p53_backhand_s1.avi",
+    "participant": 53,
+    "label": "backhand",
+    "git_blob_sha": "8c5f5de11d859404d3e01447c272b14cab5cc45a",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p5_backhand_s1.avi",
+    "participant": 5,
+    "label": "backhand",
+    "git_blob_sha": "e3e4c98614f5ab16f065c5bac340dbbd8b6ca064",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p9_backhand_s1.avi",
+    "participant": 9,
+    "label": "backhand",
+    "git_blob_sha": "f28a9d83ff5b29cbbd2d9942103c32308a79e63c",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p13_backhand2h_s1.avi",
+    "participant": 13,
+    "label": "backhand2hands",
+    "git_blob_sha": "d08cc4a88c18c59cfde87290cb442cb7408085df",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p17_backhand2h_s1.avi",
+    "participant": 17,
+    "label": "backhand2hands",
+    "git_blob_sha": "a42bf71b3aa04d47c36c5d5a998b68b0bd549fb8",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p1_backhand2h_s1.avi",
+    "participant": 1,
+    "label": "backhand2hands",
+    "git_blob_sha": "d143457decedcb62e356b2f23b68c4cbe0e42f41",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p21_backhand2h_s1.avi",
+    "participant": 21,
+    "label": "backhand2hands",
+    "git_blob_sha": "d43dbf6e811835ca71903f79460815f06a667f28",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p25_backhand2h_s1.avi",
+    "participant": 25,
+    "label": "backhand2hands",
+    "git_blob_sha": "aad6c6052a8d511a6398945c213221d602dc1e54",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p29_backhand2h_s1.avi",
+    "participant": 29,
+    "label": "backhand2hands",
+    "git_blob_sha": "f9d306f4e0103a771875eb97ad7fd02f21f45778",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p33_backhand2h_s1.avi",
+    "participant": 33,
+    "label": "backhand2hands",
+    "git_blob_sha": "91acf2ec89890d89835e02efa71882f3c4f3b41b",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p37_backhand2h_s1.avi",
+    "participant": 37,
+    "label": "backhand2hands",
+    "git_blob_sha": "689147a016ac3016f429d188525aaa3b704481d9",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p41_backhand2h_s1.avi",
+    "participant": 41,
+    "label": "backhand2hands",
+    "git_blob_sha": "3f92d90d1c2f75a7b5d64a94cdb736d1812d2461",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p45_backhand2h_s1.avi",
+    "participant": 45,
+    "label": "backhand2hands",
+    "git_blob_sha": "7150385d606fe0c6e4f6f54007d0863c639d45af",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p49_backhand2h_s1.avi",
+    "participant": 49,
+    "label": "backhand2hands",
+    "git_blob_sha": "a514f2a3a502c83fac2680596f52950ad3def863",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p53_backhand2h_s1.avi",
+    "participant": 53,
+    "label": "backhand2hands",
+    "git_blob_sha": "0bf70496b293f2930ee10aa9517270c2734573ce",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p5_backhand2h_s1.avi",
+    "participant": 5,
+    "label": "backhand2hands",
+    "git_blob_sha": "cb4f8bfe9b6d9942764050495804ef5c79606545",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p9_backhand2h_s1.avi",
+    "participant": 9,
+    "label": "backhand2hands",
+    "git_blob_sha": "6e5f48e7aeb8be96dd398cf4c69fd008cc5ceb0d",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p13_bslice_s1.avi",
+    "participant": 13,
+    "label": "backhand_slice",
+    "git_blob_sha": "0f319e58d2809e78d4704147e1899151102abbba",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p17_bslice_s1.avi",
+    "participant": 17,
+    "label": "backhand_slice",
+    "git_blob_sha": "63c6b3981c7e08cdffed8a109195b5324d89228a",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p1_bslice_s1.avi",
+    "participant": 1,
+    "label": "backhand_slice",
+    "git_blob_sha": "106cb63191a5d55a1e3c6b001e00ed48c6c4945d",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p21_bslice_s1.avi",
+    "participant": 21,
+    "label": "backhand_slice",
+    "git_blob_sha": "17346e9b70237a73019f745fb9a9ecdb8a5f9da0",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p25_bslice_s1.avi",
+    "participant": 25,
+    "label": "backhand_slice",
+    "git_blob_sha": "033528bdeb1007c451b29e74f6060da09a31ce6a",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p29_bslice_s1.avi",
+    "participant": 29,
+    "label": "backhand_slice",
+    "git_blob_sha": "aa3f7400194b4b2874e513ac7e29b36ef77f323f",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p33_bslice_s1.avi",
+    "participant": 33,
+    "label": "backhand_slice",
+    "git_blob_sha": "38b8f1969d2a1f975636fe00f9eed8c01b915511",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p37_bslice_s1.avi",
+    "participant": 37,
+    "label": "backhand_slice",
+    "git_blob_sha": "537e680b655157bc5d9365cc424b80c65748b434",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p41_bslice_s1.avi",
+    "participant": 41,
+    "label": "backhand_slice",
+    "git_blob_sha": "6a648328d3f7e38b7873ebc47d933946265e0423",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p45_bslice_s1.avi",
+    "participant": 45,
+    "label": "backhand_slice",
+    "git_blob_sha": "dd14026432107e47fb9da1a68ac1b322e54f406b",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p49_bslice_s1.avi",
+    "participant": 49,
+    "label": "backhand_slice",
+    "git_blob_sha": "51be8e872ddeb06fdda2534c78606b09b94c6cbf",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p53_bslice_s1.avi",
+    "participant": 53,
+    "label": "backhand_slice",
+    "git_blob_sha": "bdb5935ad1399c1d62cda4e7f6500d3680c1e970",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p5_bslice_s1.avi",
+    "participant": 5,
+    "label": "backhand_slice",
+    "git_blob_sha": "0c3be379cb1d5ffbd383d9edb41f966cf9a30c4b",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p9_bslice_s1.avi",
+    "participant": 9,
+    "label": "backhand_slice",
+    "git_blob_sha": "4a492aaa5fcbc1d46439b054e69467e6f90518ed",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p13_bvolley_s1.avi",
+    "participant": 13,
+    "label": "backhand_volley",
+    "git_blob_sha": "88c2565011bfa131aaa18a63930226ef50474fbf",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p17_bvolley_s1.avi",
+    "participant": 17,
+    "label": "backhand_volley",
+    "git_blob_sha": "2644c0972bbc24d6561e701d8200513185f116ce",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p1_bvolley_s1.avi",
+    "participant": 1,
+    "label": "backhand_volley",
+    "git_blob_sha": "953f2a71515c73c20cfbe26d558a45dcd72a6fe1",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p21_bvolley_s1.avi",
+    "participant": 21,
+    "label": "backhand_volley",
+    "git_blob_sha": "0637a3e0dadc75d3710f47f599d9a0b357ffb857",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p25_bvolley_s1.avi",
+    "participant": 25,
+    "label": "backhand_volley",
+    "git_blob_sha": "efb0c501bcd7e4921872f6d9ebe6b2f7a21f9c93",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p29_bvolley_s1.avi",
+    "participant": 29,
+    "label": "backhand_volley",
+    "git_blob_sha": "d9beaf07a7bd58ff2d7eee3cdf0f253623d1bd0b",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p33_bvolley_s1.avi",
+    "participant": 33,
+    "label": "backhand_volley",
+    "git_blob_sha": "5b95c768f4fc8a4a7127bd28af1d96ac1d564576",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p37_bvolley_s1.avi",
+    "participant": 37,
+    "label": "backhand_volley",
+    "git_blob_sha": "cc05bfadf04dfa72b81e2a71ea291b66f3486ab8",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p41_bvolley_s1.avi",
+    "participant": 41,
+    "label": "backhand_volley",
+    "git_blob_sha": "f727779b9c62497598c331885f9a9b4045c521ce",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p45_bvolley_s1.avi",
+    "participant": 45,
+    "label": "backhand_volley",
+    "git_blob_sha": "6304540fcfe1dd6ae4ec0af0079577e2d4c6fa28",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p49_bvolley_s1.avi",
+    "participant": 49,
+    "label": "backhand_volley",
+    "git_blob_sha": "b782021d4e8d359d33f01349e321ed55d8a77021",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p53_bvolley_s1.avi",
+    "participant": 53,
+    "label": "backhand_volley",
+    "git_blob_sha": "a87a678f6356aa27fea244e87417e485a373dd37",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p5_bvolley_s1.avi",
+    "participant": 5,
+    "label": "backhand_volley",
+    "git_blob_sha": "6d032e7949511e2b1815ca95ff17642b7740e7ec",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p9_bvolley_s1.avi",
+    "participant": 9,
+    "label": "backhand_volley",
+    "git_blob_sha": "5bd4dd5a55b8a5de9c175fd12f4ce4bbe9220f72",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p13_serflat_s1.avi",
+    "participant": 13,
+    "label": "flat_service",
+    "git_blob_sha": "1f954c1dda958028eb08b29f53eeb8cfed0c2042",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p17_serflat_s1.avi",
+    "participant": 17,
+    "label": "flat_service",
+    "git_blob_sha": "6424fabed538c5f2b6651f3b8a6f70e9a4092aa3",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p1_serflat_s1.avi",
+    "participant": 1,
+    "label": "flat_service",
+    "git_blob_sha": "24dde42a9b2a9885e6016148fd3813ac8ab065f9",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p21_serflat_s1.avi",
+    "participant": 21,
+    "label": "flat_service",
+    "git_blob_sha": "fc1248a131a362451374e0710d3706c3af3a2e61",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p25_serflat_s1.avi",
+    "participant": 25,
+    "label": "flat_service",
+    "git_blob_sha": "3e0b6af5b928babd091aaf642ae7c268eadff520",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p29_serflat_s1.avi",
+    "participant": 29,
+    "label": "flat_service",
+    "git_blob_sha": "794f51c31da05f28f20181c15cb0ad4e3c776a6c",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p33_serflat_s1.avi",
+    "participant": 33,
+    "label": "flat_service",
+    "git_blob_sha": "19058236e155db32350d22130a6fed6a4c94f47a",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p37_serflat_s1.avi",
+    "participant": 37,
+    "label": "flat_service",
+    "git_blob_sha": "06c69515474cdffb75b4962738da86ccf42a0111",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p41_serflat_s1.avi",
+    "participant": 41,
+    "label": "flat_service",
+    "git_blob_sha": "91daeb390a2d2edfcb0e75d863300600dd899118",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p45_serflat_s1.avi",
+    "participant": 45,
+    "label": "flat_service",
+    "git_blob_sha": "50936431a1f4daff687e8d43bc41409558d479a3",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p49_serflat_s1.avi",
+    "participant": 49,
+    "label": "flat_service",
+    "git_blob_sha": "ffe11d6648d0ee5d2258ddf877d8ebe71e2517c6",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p53_serflat_s1.avi",
+    "participant": 53,
+    "label": "flat_service",
+    "git_blob_sha": "7c5d28798de5528deecb662fc761d564a554550c",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p5_serflat_s1.avi",
+    "participant": 5,
+    "label": "flat_service",
+    "git_blob_sha": "db083388ce7591aeeb9d402684965e941bafc096",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p9_serflat_s1.avi",
+    "participant": 9,
+    "label": "flat_service",
+    "git_blob_sha": "05c941167c25c8a9db3e3787362e38b7220e61ab",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p13_foreflat_s1.avi",
+    "participant": 13,
+    "label": "forehand_flat",
+    "git_blob_sha": "0fe1e225bffdfaf9e04421ba0157a46ae255e083",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p17_foreflat_s1.avi",
+    "participant": 17,
+    "label": "forehand_flat",
+    "git_blob_sha": "aed6f0410336e7313c0c116f5bc2e4b0a05dbc2f",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p1_foreflat_s1.avi",
+    "participant": 1,
+    "label": "forehand_flat",
+    "git_blob_sha": "40baa5da43392b197d0b926e83e6519b3da504f9",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p21_foreflat_s1.avi",
+    "participant": 21,
+    "label": "forehand_flat",
+    "git_blob_sha": "3a10298b8d7c635817836efa1b29bcc6bf6adcba",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p25_foreflat_s1.avi",
+    "participant": 25,
+    "label": "forehand_flat",
+    "git_blob_sha": "1ce2174ae4d57635b76f879751bc74d4b5570164",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p29_foreflat_s1.avi",
+    "participant": 29,
+    "label": "forehand_flat",
+    "git_blob_sha": "62ed99e1fa53d490ee5d4d68a0ff77e52ef52933",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p33_foreflat_s1.avi",
+    "participant": 33,
+    "label": "forehand_flat",
+    "git_blob_sha": "38c6a10e748a0cf5552595385b6bdc2640cd691b",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p37_foreflat_s1.avi",
+    "participant": 37,
+    "label": "forehand_flat",
+    "git_blob_sha": "1bae1def15b33754ccb4e2e10bfd7ec78a3a297f",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p41_foreflat_s1.avi",
+    "participant": 41,
+    "label": "forehand_flat",
+    "git_blob_sha": "f573047caee53640e2acecd8cf1c9ea524f633e9",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p45_foreflat_s1.avi",
+    "participant": 45,
+    "label": "forehand_flat",
+    "git_blob_sha": "4f14a4ee034f7a8f86c4bbf2cbbbfa661ec91270",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p49_foreflat_s1.avi",
+    "participant": 49,
+    "label": "forehand_flat",
+    "git_blob_sha": "760d71b027e51e75f24ff00595f389196ed9ab63",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p53_foreflat_s1.avi",
+    "participant": 53,
+    "label": "forehand_flat",
+    "git_blob_sha": "9cc52085f982559bcc789d71969feec56bf69405",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p5_foreflat_s1.avi",
+    "participant": 5,
+    "label": "forehand_flat",
+    "git_blob_sha": "501387b1790e79cac790b276e8e07df83ff1c7cd",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p9_foreflat_s1.avi",
+    "participant": 9,
+    "label": "forehand_flat",
+    "git_blob_sha": "aa6d9cc7e19c90b751b573f671a7567f254a7523",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p13_foreopen_s1.avi",
+    "participant": 13,
+    "label": "forehand_openstands",
+    "git_blob_sha": "ec6eb4c25f3e64ba120df674550155dd5397c9af",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p17_foreopen_s1.avi",
+    "participant": 17,
+    "label": "forehand_openstands",
+    "git_blob_sha": "b14057ee0034625ea30f67c076b4c191f2c5ab8c",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p1_foreopen_s1.avi",
+    "participant": 1,
+    "label": "forehand_openstands",
+    "git_blob_sha": "2ad287b88a4930653db17f343ee08890d4390cf5",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p21_foreopen_s1.avi",
+    "participant": 21,
+    "label": "forehand_openstands",
+    "git_blob_sha": "e83c6375bdac74d5a650b649d23a2c8f8b5969cf",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p25_foreopen_s1.avi",
+    "participant": 25,
+    "label": "forehand_openstands",
+    "git_blob_sha": "f7525e2fb3fd1234128003b35a331c76fed7bfde",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p29_foreopen_s1.avi",
+    "participant": 29,
+    "label": "forehand_openstands",
+    "git_blob_sha": "253d9f1f3d4dc8b42f7f9f4eb6e830d98e805835",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p33_foreopen_s1.avi",
+    "participant": 33,
+    "label": "forehand_openstands",
+    "git_blob_sha": "0d462779d9769bcde30374c40d9fb977489d72e8",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p37_foreopen_s1.avi",
+    "participant": 37,
+    "label": "forehand_openstands",
+    "git_blob_sha": "1a8ead2a72012336786d194c7f401d1a805e619f",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p41_foreopen_s1.avi",
+    "participant": 41,
+    "label": "forehand_openstands",
+    "git_blob_sha": "6f9d6952f80b0c5067813ad33022d69b3b87d32c",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p45_foreopen_s1.avi",
+    "participant": 45,
+    "label": "forehand_openstands",
+    "git_blob_sha": "08e8879095ca312540987c6f898d19ae2a243ffd",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p49_foreopen_s1.avi",
+    "participant": 49,
+    "label": "forehand_openstands",
+    "git_blob_sha": "046384cf7d9b43d62e598e47e9c7d15d9fcb3a9c",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p53_foreopen_s1.avi",
+    "participant": 53,
+    "label": "forehand_openstands",
+    "git_blob_sha": "21635f6d6794157a8971bcc8e6a0b9b1dc206d07",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p5_foreopen_s1.avi",
+    "participant": 5,
+    "label": "forehand_openstands",
+    "git_blob_sha": "318a58aa029a645b9fbd96a71c6746b6935486d7",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p9_foreopen_s1.avi",
+    "participant": 9,
+    "label": "forehand_openstands",
+    "git_blob_sha": "f8c353e62e34d384d34b753c4925282587669b28",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p13_fslice_s1.avi",
+    "participant": 13,
+    "label": "forehand_slice",
+    "git_blob_sha": "f5aa8b46858d39d3729988dd0910d72d60616e14",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p17_fslice_s1.avi",
+    "participant": 17,
+    "label": "forehand_slice",
+    "git_blob_sha": "c7414a57bd2b362d3b8203a03c9ec0c36b059f3a",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p1_fslice_s1.avi",
+    "participant": 1,
+    "label": "forehand_slice",
+    "git_blob_sha": "102c169af60e9ec3422b045a8fd5aa8a5452e8d9",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p21_fslice_s1.avi",
+    "participant": 21,
+    "label": "forehand_slice",
+    "git_blob_sha": "93c318a62095a0fd84d65df6c4067fda72e8df6b",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p25_fslice_s1.avi",
+    "participant": 25,
+    "label": "forehand_slice",
+    "git_blob_sha": "fdb33d912f30dd8b118c5e1be4e105a39609dabd",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p29_fslice_s1.avi",
+    "participant": 29,
+    "label": "forehand_slice",
+    "git_blob_sha": "ddea897e8a958b9cd3a87e1a6b80bc1f485c0aef",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p33_fslice_s1.avi",
+    "participant": 33,
+    "label": "forehand_slice",
+    "git_blob_sha": "cf7b064801c787f33f61c9e68809c1904e70ffb9",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p37_fslice_s1.avi",
+    "participant": 37,
+    "label": "forehand_slice",
+    "git_blob_sha": "17c5896831793f7ad6191e163abd3aa4581f32b4",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p41_fslice_s1.avi",
+    "participant": 41,
+    "label": "forehand_slice",
+    "git_blob_sha": "675ca299d592cdab86cc02992140d7e5ff3cf171",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p45_fslice_s1.avi",
+    "participant": 45,
+    "label": "forehand_slice",
+    "git_blob_sha": "d8165b3f39b74f52f4b1d1a8f9b3a087e5c9eddf",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p49_fslice_s1.avi",
+    "participant": 49,
+    "label": "forehand_slice",
+    "git_blob_sha": "77165d700479efb78fc2688c1eaf1918655cdccf",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p53_fslice_s1.avi",
+    "participant": 53,
+    "label": "forehand_slice",
+    "git_blob_sha": "c4cf5e1807f292d24600f1c00c5826c29a9ddcd7",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p5_fslice_s1.avi",
+    "participant": 5,
+    "label": "forehand_slice",
+    "git_blob_sha": "b2cec05691e8091ea6ba382e0b782ca890d79223",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p9_fslice_s1.avi",
+    "participant": 9,
+    "label": "forehand_slice",
+    "git_blob_sha": "e0c7bfcc77aba69bba0157388a503aa31d8fb957",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p13_fvolley_s1.avi",
+    "participant": 13,
+    "label": "forehand_volley",
+    "git_blob_sha": "335b6cd6b6b819598f73047b3c55e3dbc01a7a03",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p17_fvolley_s1.avi",
+    "participant": 17,
+    "label": "forehand_volley",
+    "git_blob_sha": "b45b08aacd467958fc1050c4cdec36c00e3601f0",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p1_fvolley_s1.avi",
+    "participant": 1,
+    "label": "forehand_volley",
+    "git_blob_sha": "a18f3421ff1ec139dd5905130010f0353bbc2872",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p21_fvolley_s1.avi",
+    "participant": 21,
+    "label": "forehand_volley",
+    "git_blob_sha": "22ff33d5767cfcd709b48aab811169372e0309f6",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p25_fvolley_s1.avi",
+    "participant": 25,
+    "label": "forehand_volley",
+    "git_blob_sha": "63629df022f4b8947d957f0a2eb7a9b436f29256",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p29_fvolley_s1.avi",
+    "participant": 29,
+    "label": "forehand_volley",
+    "git_blob_sha": "40f3a0d02832500f144fa3b7f320c673ef8bb663",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p33_fvolley_s1.avi",
+    "participant": 33,
+    "label": "forehand_volley",
+    "git_blob_sha": "9a361972abbbfdf3f302d7ba7a13e846b63aa54c",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p37_fvolley_s1.avi",
+    "participant": 37,
+    "label": "forehand_volley",
+    "git_blob_sha": "9187465e5b096e2c0338bbe17c5bea582ddbd29c",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p41_fvolley_s1.avi",
+    "participant": 41,
+    "label": "forehand_volley",
+    "git_blob_sha": "254304736491f2a6c7d33d001965df8a1ec12f57",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p45_fvolley_s1.avi",
+    "participant": 45,
+    "label": "forehand_volley",
+    "git_blob_sha": "fa637f9cde2d71a4e792e8942199e42e0a1eb8f0",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p49_fvolley_s1.avi",
+    "participant": 49,
+    "label": "forehand_volley",
+    "git_blob_sha": "508314783862279e4e147e9a0e2537a369f3e833",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p53_fvolley_s1.avi",
+    "participant": 53,
+    "label": "forehand_volley",
+    "git_blob_sha": "4b76281796e6c1c670d2a529da092d2df4286e79",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p5_fvolley_s1.avi",
+    "participant": 5,
+    "label": "forehand_volley",
+    "git_blob_sha": "1a81603b19d41dced3dc0bb7e90f538386fe8ffe",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p9_fvolley_s1.avi",
+    "participant": 9,
+    "label": "forehand_volley",
+    "git_blob_sha": "880d4b2c7faccca3b8fbce94f52e9d0016578b74",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p13_serkick_s1.avi",
+    "participant": 13,
+    "label": "kick_service",
+    "git_blob_sha": "eb0e71caa773d3b6d38fa1eac0d06d0388c46f83",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p17_serkick_s1.avi",
+    "participant": 17,
+    "label": "kick_service",
+    "git_blob_sha": "3c07ac8ea83dfd822be5443b6d561fc6169458af",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p1_serkick_s1.avi",
+    "participant": 1,
+    "label": "kick_service",
+    "git_blob_sha": "63066c372629cc894d5ac6dfcca8064b9003f52b",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p21_serkick_s1.avi",
+    "participant": 21,
+    "label": "kick_service",
+    "git_blob_sha": "42151fe4b52fd8bbf52528fe76f91b43ec7a33f6",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p25_serkick_s1.avi",
+    "participant": 25,
+    "label": "kick_service",
+    "git_blob_sha": "b1d98fe8b95160cc9bfd4d4b22641c17cd2d6062",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p29_serkick_s1.avi",
+    "participant": 29,
+    "label": "kick_service",
+    "git_blob_sha": "e297a31560e182078c98cdb392d8062ca9a4fb68",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p33_serkick_s1.avi",
+    "participant": 33,
+    "label": "kick_service",
+    "git_blob_sha": "502497685a696a42da5b059c4c2875fab5209d3a",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p37_serkick_s1.avi",
+    "participant": 37,
+    "label": "kick_service",
+    "git_blob_sha": "15d988cb42304cc0a41ab30d199c834e2493c5c5",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p41_serkick_s1.avi",
+    "participant": 41,
+    "label": "kick_service",
+    "git_blob_sha": "ef183efd546dd2899411c38d9f44c8d78d3a4230",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p45_serkick_s1.avi",
+    "participant": 45,
+    "label": "kick_service",
+    "git_blob_sha": "1ad01cacc8959e94249e1aef916a6e7ac042767a",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p49_serkick_s1.avi",
+    "participant": 49,
+    "label": "kick_service",
+    "git_blob_sha": "eb9cff81365787a98e26d2c73bc13eb938554340",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p53_serkick_s1.avi",
+    "participant": 53,
+    "label": "kick_service",
+    "git_blob_sha": "365edbb8ef54b759a67b1dd89f5492b037af8edd",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p5_serkick_s1.avi",
+    "participant": 5,
+    "label": "kick_service",
+    "git_blob_sha": "ebc6b6ef2a08402c055f43c3130ac6569ee518af",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p9_serkick_s1.avi",
+    "participant": 9,
+    "label": "kick_service",
+    "git_blob_sha": "09e8fa87983a6ca78fb63fc5bb51a03c3a13f88d",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p13_serslice_s1.avi",
+    "participant": 13,
+    "label": "slice_service",
+    "git_blob_sha": "b5dbfb854a88488f6be41d9f0eb7f6b3e0651def",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p17_serslice_s1.avi",
+    "participant": 17,
+    "label": "slice_service",
+    "git_blob_sha": "d2a9a7beb83886421d76a1d61ffade7d9abc5034",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p1_serslice_s1.avi",
+    "participant": 1,
+    "label": "slice_service",
+    "git_blob_sha": "44a094373d7835babc0577b841a6291c225862c0",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p21_serslice_s1.avi",
+    "participant": 21,
+    "label": "slice_service",
+    "git_blob_sha": "9f76275063c1c4299bff960dc37be34a7fa2a4bd",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p25_serslice_s1.avi",
+    "participant": 25,
+    "label": "slice_service",
+    "git_blob_sha": "e3e73dae28102aa3100de11221ee76200d2cea98",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p29_serslice_s1.avi",
+    "participant": 29,
+    "label": "slice_service",
+    "git_blob_sha": "3d1be94ff04a581161b9d5f0cbe9ea29a44a39e7",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p33_serslice_s1.avi",
+    "participant": 33,
+    "label": "slice_service",
+    "git_blob_sha": "399c252f5c71608ace77bdf46e9c6f22795a8ee7",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p37_serslice_s1.avi",
+    "participant": 37,
+    "label": "slice_service",
+    "git_blob_sha": "16b4d25198f9e22d5158c7a4f178853beb9cbd1d",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p41_serslice_s1.avi",
+    "participant": 41,
+    "label": "slice_service",
+    "git_blob_sha": "54457d55cf137037cd479b1b2ec42a666b86ffb5",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p45_serslice_s1.avi",
+    "participant": 45,
+    "label": "slice_service",
+    "git_blob_sha": "43bd683629547bc5da1b0de42da8521d16e0f9f0",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p49_serslice_s1.avi",
+    "participant": 49,
+    "label": "slice_service",
+    "git_blob_sha": "12ce3ccdf591ac66c53b649eda1c8f6cebf573aa",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p53_serslice_s1.avi",
+    "participant": 53,
+    "label": "slice_service",
+    "git_blob_sha": "38667f029b9e57a0903616bd7c8b3f0d70f01724",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p5_serslice_s1.avi",
+    "participant": 5,
+    "label": "slice_service",
+    "git_blob_sha": "127255d3c12bf66d150cc8a1a888fe52719c30e8",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p9_serslice_s1.avi",
+    "participant": 9,
+    "label": "slice_service",
+    "git_blob_sha": "e4914605d9430a6261db1e9907e5ea2a841f31ad",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p13_smash_s1.avi",
+    "participant": 13,
+    "label": "smash",
+    "git_blob_sha": "08ac825735fbbc47623f48d5cf76e465fc664cdc",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p17_smash_s1.avi",
+    "participant": 17,
+    "label": "smash",
+    "git_blob_sha": "3e0eceb4d5c141081e17bddf72ca7c48b2782fe2",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p1_smash_s1.avi",
+    "participant": 1,
+    "label": "smash",
+    "git_blob_sha": "38ade29e11f46535bfb84f764114e2816048998b",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p21_smash_s1.avi",
+    "participant": 21,
+    "label": "smash",
+    "git_blob_sha": "960ca0e1b36724d7932c55a5617bebb1068f4828",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p25_smash_s1.avi",
+    "participant": 25,
+    "label": "smash",
+    "git_blob_sha": "b1c766d9f4f713a801b75e5ee0ffc8e2bd0f6474",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p29_smash_s1.avi",
+    "participant": 29,
+    "label": "smash",
+    "git_blob_sha": "408d503a10da6bacf12232af484984cbc52df272",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p33_smash_s1.avi",
+    "participant": 33,
+    "label": "smash",
+    "git_blob_sha": "7a89e9c72f7844371666e4038bc0cef8d9ac6671",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p37_smash_s1.avi",
+    "participant": 37,
+    "label": "smash",
+    "git_blob_sha": "b4cd3c5eb9d25902a1e2e810b4359c703fa53eb7",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p41_smash_s1.avi",
+    "participant": 41,
+    "label": "smash",
+    "git_blob_sha": "f7dadefbad8a8a87ef801ea1be08a5ccf435ada0",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p45_smash_s1.avi",
+    "participant": 45,
+    "label": "smash",
+    "git_blob_sha": "c784409a31f6716b03c4c864bfaf6985e7c57851",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p49_smash_s1.avi",
+    "participant": 49,
+    "label": "smash",
+    "git_blob_sha": "23169753b378d1d5dd8c9f5ad3991b9745c87e4e",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p53_smash_s1.avi",
+    "participant": 53,
+    "label": "smash",
+    "git_blob_sha": "64ee91f6ddb30a1202bed0641cf3b4df08e0ee5b",
+    "split": "test"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p5_smash_s1.avi",
+    "participant": 5,
+    "label": "smash",
+    "git_blob_sha": "bfa87862121888fbbf1260c515e2fb3c98f38978",
+    "split": "train"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p9_smash_s1.avi",
+    "participant": 9,
+    "label": "smash",
+    "git_blob_sha": "e33cb21c26342d7eb145b8fb3628fd91f44cc019",
+    "split": "test"
+  }
+]

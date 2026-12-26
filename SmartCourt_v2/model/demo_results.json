@@ -1,0 +1,46 @@
+[
+  {
+    "file": "p2_foreflat_s1.avi",
+    "dataset_label": "forehand_flat",
+    "status": "ok",
+    "detected_frame_fraction": 1.0,
+    "prediction": "forehand_flat",
+    "top_three": [
+      {
+        "stroke": "forehand_flat",
+        "relative_score": 1.63264
+      },
+      {
+        "stroke": "forehand_openstands",
+        "relative_score": 0.921822
+      },
+      {
+        "stroke": "forehand_slice",
+        "relative_score": 0.810438
+      }
+    ],
+    "score_note": "Scores rank stroke labels and are not calibrated confidence probabilities."
+  },
+  {
+    "file": "p2_serkick_s1.avi",
+    "dataset_label": "kick_service",
+    "status": "ok",
+    "detected_frame_fraction": 1.0,
+    "prediction": "flat_service",
+    "top_three": [
+      {
+        "stroke": "flat_service",
+        "relative_score": 1.904721
+      },
+      {
+        "stroke": "kick_service",
+        "relative_score": 1.186953
+      },
+      {
+        "stroke": "smash",
+        "relative_score": 0.969703
+      }
+    ],
+    "score_note": "Scores rank stroke labels and are not calibrated confidence probabilities."
+  }
+]

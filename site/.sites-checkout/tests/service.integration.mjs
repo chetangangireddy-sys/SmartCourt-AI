@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+const origin='http://127.0.0.1:5178';
+let cookie='';
+async function request(path,method='GET',body,extra={}){return fetch(origin+path,{method,redirect:'manual',headers:{...(cookie?{Cookie:cookie}:{}),...(method!=='GET'?{Origin:origin}:{}),...(body?{'Content-Type':'application/json'}:{}),...extra},body:body?JSON.stringify(body):undefined});}
+let r=await request('/api/service/account');assert.equal(r.status,401,'Anonymous API must reject');
+r=await request('/signin-with-chatgpt?return_to=/app');cookie=r.headers.getSetCookie().map(x=>x.split(';')[0]).join('; ');assert.ok(cookie,'Local sign-in should set a cookie');
+r=await request('/api/service/account');assert.equal(r.status,200);const before=await r.json();
+r=await request('/api/service/account','PUT',{name:'Integration test',hand:'left',setup:'partner',goal:'Movement'});assert.equal(r.status,200);
+r=await request('/api/service/account');assert.equal((await r.json()).profile.hand,'left','Preferences persist');
+r=await request('/api/service/account','PUT',{}, {Origin:'https://foreign.invalid'});assert.equal(r.status,403,'Reject cross-origin writes');
+r=await request('/api/service/sessions','POST',{title:'Invalid',report:{}});assert.equal(r.status,400,'Reject invalid analysis');
+const report={source:'mediapipe-world-v1',duration:1,side:'left',goal:'Movement',setup:'partner',rows:[{time:0,angle:90,inferenceMs:20},{time:.1,angle:100,inferenceMs:22}]};
+r=await request('/api/service/sessions','POST',{title:'Integration fixture — not real evidence',report});assert.equal(r.status,201);const s=(await r.json()).session;assert.equal(s.report.min,90);assert.equal(s.report.meanMs,21);
+r=await request('/api/service/sessions');assert.ok((await r.json()).sessions.some(x=>x.id===s.id),'Session survives subsequent request');
+r=await request('/api/service/sessions/'+s.id,'PATCH',{completed:[0,0,2,99]});assert.deepEqual((await r.json()).completed,[0,2]);
+r=await request('/api/service/sessions/00000000-0000-0000-0000-000000000000','DELETE');assert.equal(r.status,404,'Unknown sessions do not mutate');
+const media=Buffer.from('Synthetic storage fixture; not customer video or evidence.');
+r=await fetch(origin+'/api/service/sessions/'+s.id+'/video',{method:'PUT',headers:{Cookie:cookie,Origin:origin,'Content-Type':'video/mp4'},body:media});assert.equal(r.status,200,'Optional video storage saves');
+r=await request('/api/service/sessions/'+s.id+'/video');assert.equal(Buffer.from(await r.arrayBuffer()).toString(),media.toString(),'Video bytes persist');
+r=await request('/api/service/sessions/'+s.id+'/video','GET',undefined,{Range:'bytes=0-4'});assert.equal(r.status,206);assert.equal(Buffer.from(await r.arrayBuffer()).toString(),media.subarray(0,5).toString(),'Video range requests support seeking');
+r=await request('/api/service/sessions/'+s.id,'DELETE');assert.equal(r.status,200);
+r=await request('/api/service/sessions');assert.ok(!(await r.json()).sessions.some(x=>x.id===s.id));
+if(before.profile)await request('/api/service/account','PUT',before.profile);
+console.log('PASS: authentication, cross-origin protection, profile persistence, analysis validation, session CRUD, original-media persistence/range requests, and practice checklist. Synthetic fixture deleted; no feedback or research evidence fabricated.');

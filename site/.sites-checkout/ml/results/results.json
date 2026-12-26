@@ -1,0 +1,297 @@
+{
+  "method": "OpenCV random-forest RGB temporal appearance/motion baseline, 16 frames resized to 24x24; no pose input",
+  "dataset": "THETIS RGB, first repetition only",
+  "repository_commit": "2c68a9426afb5a9528b8f7c58091fb8a254ccbea",
+  "train_participants": [
+    1,
+    5,
+    13,
+    17,
+    21,
+    29,
+    33,
+    37,
+    45,
+    49
+  ],
+  "test_participants": [
+    9,
+    25,
+    41,
+    53
+  ],
+  "participant_overlap": [],
+  "train_clips": 120,
+  "test_clips": 48,
+  "classes": [
+    "backhand",
+    "backhand2hands",
+    "backhand_slice",
+    "backhand_volley",
+    "flat_service",
+    "forehand_flat",
+    "forehand_openstands",
+    "forehand_slice",
+    "forehand_volley",
+    "kick_service",
+    "slice_service",
+    "smash"
+  ],
+  "accuracy": 0.1875,
+  "macro_f1": 0.15575396825396828,
+  "classification_report": {
+    "backhand": {
+      "precision": 0.3333333333333333,
+      "recall": 0.25,
+      "f1-score": 0.28571428571428575,
+      "support": 4
+    },
+    "backhand2hands": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 4
+    },
+    "backhand_slice": {
+      "precision": 0.5,
+      "recall": 0.25,
+      "f1-score": 0.3333333333333333,
+      "support": 4
+    },
+    "backhand_volley": {
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 4
+    },
+    "flat_service": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0,
+      "support": 4
+    },
+    "forehand_flat": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0,
+      "support": 4
+    },
+    "forehand_openstands": {
+      "precision": 0,
+      "recall": 0.0,
+      "f1-score": 0,
+      "support": 4
+    },
+    "forehand_slice": {
+      "precision": 0.16666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.25,
+      "support": 4
+    },
+    "forehand_volley": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0,
+      "support": 4
+    },
+    "kick_service": {
+      "precision": 0.125,
+      "recall": 0.25,
+      "f1-score": 0.16666666666666666,
+      "support": 4
+    },
+    "slice_service": {
+      "precision": 0,
+      "recall": 0.0,
+      "f1-score": 0,
+      "support": 4
+    },
+    "smash": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0,
+      "support": 4
+    }
+  },
+  "confusion_matrix": [
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0
+    ]
+  ],
+  "failed_clips": [],
+  "training_seconds": 1.0577811660477892,
+  "classifier_only_ms_per_clip": 0.050815979193430394,
+  "limitations": [
+    "Small selected dataset subset and single held-out split",
+    "Kinect indoor RGB, not phone footage",
+    "Appearance and background confounds remain",
+    "No preprocessing or model selection tuned on test results",
+    "Not a 3D biomechanics model; no angle, speed, placement, or tactic validation",
+    "Classifier timing excludes video decoding and feature extraction"
+  ]
+}

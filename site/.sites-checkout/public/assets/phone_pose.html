@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Court phone-video test</title>
+<style>
+body { max-width: 760px; margin: 30px auto; padding: 0 18px; background: #f1efe6; color: #0f231a; font: 17px system-ui; }
+video, canvas { display: block; max-width: 100%; max-height: 350px; margin: 12px 0; background: #0f231a; }
+label { display: block; margin: 10px 0; } button { font: inherit; padding: 6px 12px; }
+#status { white-space: pre-wrap; font-weight: bold; }
+</style>
+<h1>Smart Court phone-video test</h1>
+<p>Choose a short clip of one player filmed from the side. Include only the stroke you want to measure. Use a video that this browser can play, such as an H.264 MP4. MediaPipe downloads its model on the first run and processes the video in your browser.</p>
+<label>Forehand clip <input type="file" id="file" accept="video/*"></label>
+<label>Hitting arm <select id="arm"><option value="right">Right</option><option value="left">Left</option></select></label>
+<video id="video" controls playsinline muted></video>
+<button id="run" disabled>Measure clip</button>
+<button id="save" disabled>Save frame measurements</button>
+<p id="status" role="status" aria-live="polite"></p>
+<canvas id="overlay" hidden aria-label="Sample frame with detected hitting-arm landmarks"></canvas>
+<p>Samples at 10 Hz. The prototype checks for all three landmarks at visibility ≥0.70 and requires 90% coverage before showing a clip summary. Angles describe the camera image. The tool reports measurements for comparison with a manual reference.</p>
+<script type="module" src="./phone_pose.mjs"></script>
+</html>

@@ -1,0 +1,242 @@
+[
+  {
+    "path": "VIDEO_RGB/backhand/p25_backhand_s1.avi",
+    "actual": "backhand",
+    "predicted": "backhand_volley"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p41_backhand_s1.avi",
+    "actual": "backhand",
+    "predicted": "kick_service"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p53_backhand_s1.avi",
+    "actual": "backhand",
+    "predicted": "backhand"
+  },
+  {
+    "path": "VIDEO_RGB/backhand/p9_backhand_s1.avi",
+    "actual": "backhand",
+    "predicted": "forehand_flat"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p25_backhand2h_s1.avi",
+    "actual": "backhand2hands",
+    "predicted": "backhand2hands"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p41_backhand2h_s1.avi",
+    "actual": "backhand2hands",
+    "predicted": "forehand_flat"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p53_backhand2h_s1.avi",
+    "actual": "backhand2hands",
+    "predicted": "smash"
+  },
+  {
+    "path": "VIDEO_RGB/backhand2hands/p9_backhand2h_s1.avi",
+    "actual": "backhand2hands",
+    "predicted": "backhand2hands"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p25_bslice_s1.avi",
+    "actual": "backhand_slice",
+    "predicted": "backhand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p41_bslice_s1.avi",
+    "actual": "backhand_slice",
+    "predicted": "backhand_volley"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p53_bslice_s1.avi",
+    "actual": "backhand_slice",
+    "predicted": "backhand"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_slice/p9_bslice_s1.avi",
+    "actual": "backhand_slice",
+    "predicted": "backhand2hands"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p25_bvolley_s1.avi",
+    "actual": "backhand_volley",
+    "predicted": "backhand_volley"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p41_bvolley_s1.avi",
+    "actual": "backhand_volley",
+    "predicted": "backhand_volley"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p53_bvolley_s1.avi",
+    "actual": "backhand_volley",
+    "predicted": "forehand_flat"
+  },
+  {
+    "path": "VIDEO_RGB/backhand_volley/p9_bvolley_s1.avi",
+    "actual": "backhand_volley",
+    "predicted": "forehand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p25_serflat_s1.avi",
+    "actual": "flat_service",
+    "predicted": "backhand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p41_serflat_s1.avi",
+    "actual": "flat_service",
+    "predicted": "kick_service"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p53_serflat_s1.avi",
+    "actual": "flat_service",
+    "predicted": "kick_service"
+  },
+  {
+    "path": "VIDEO_RGB/flat_service/p9_serflat_s1.avi",
+    "actual": "flat_service",
+    "predicted": "forehand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p25_foreflat_s1.avi",
+    "actual": "forehand_flat",
+    "predicted": "forehand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p41_foreflat_s1.avi",
+    "actual": "forehand_flat",
+    "predicted": "backhand_volley"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p53_foreflat_s1.avi",
+    "actual": "forehand_flat",
+    "predicted": "kick_service"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_flat/p9_foreflat_s1.avi",
+    "actual": "forehand_flat",
+    "predicted": "forehand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p25_foreopen_s1.avi",
+    "actual": "forehand_openstands",
+    "predicted": "forehand_volley"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p41_foreopen_s1.avi",
+    "actual": "forehand_openstands",
+    "predicted": "smash"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p53_foreopen_s1.avi",
+    "actual": "forehand_openstands",
+    "predicted": "forehand_flat"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_openstands/p9_foreopen_s1.avi",
+    "actual": "forehand_openstands",
+    "predicted": "forehand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p25_fslice_s1.avi",
+    "actual": "forehand_slice",
+    "predicted": "forehand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p41_fslice_s1.avi",
+    "actual": "forehand_slice",
+    "predicted": "backhand2hands"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p53_fslice_s1.avi",
+    "actual": "forehand_slice",
+    "predicted": "forehand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_slice/p9_fslice_s1.avi",
+    "actual": "forehand_slice",
+    "predicted": "forehand_flat"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p25_fvolley_s1.avi",
+    "actual": "forehand_volley",
+    "predicted": "forehand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p41_fvolley_s1.avi",
+    "actual": "forehand_volley",
+    "predicted": "backhand_volley"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p53_fvolley_s1.avi",
+    "actual": "forehand_volley",
+    "predicted": "forehand_flat"
+  },
+  {
+    "path": "VIDEO_RGB/forehand_volley/p9_fvolley_s1.avi",
+    "actual": "forehand_volley",
+    "predicted": "forehand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p25_serkick_s1.avi",
+    "actual": "kick_service",
+    "predicted": "flat_service"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p41_serkick_s1.avi",
+    "actual": "kick_service",
+    "predicted": "kick_service"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p53_serkick_s1.avi",
+    "actual": "kick_service",
+    "predicted": "backhand"
+  },
+  {
+    "path": "VIDEO_RGB/kick_service/p9_serkick_s1.avi",
+    "actual": "kick_service",
+    "predicted": "forehand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p25_serslice_s1.avi",
+    "actual": "slice_service",
+    "predicted": "backhand_volley"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p41_serslice_s1.avi",
+    "actual": "slice_service",
+    "predicted": "kick_service"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p53_serslice_s1.avi",
+    "actual": "slice_service",
+    "predicted": "flat_service"
+  },
+  {
+    "path": "VIDEO_RGB/slice_service/p9_serslice_s1.avi",
+    "actual": "slice_service",
+    "predicted": "forehand_slice"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p25_smash_s1.avi",
+    "actual": "smash",
+    "predicted": "backhand_volley"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p41_smash_s1.avi",
+    "actual": "smash",
+    "predicted": "kick_service"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p53_smash_s1.avi",
+    "actual": "smash",
+    "predicted": "kick_service"
+  },
+  {
+    "path": "VIDEO_RGB/smash/p9_smash_s1.avi",
+    "actual": "smash",
+    "predicted": "forehand_slice"
+  }
+]

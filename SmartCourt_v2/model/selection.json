@@ -1,0 +1,1170 @@
+{
+  "chosen": {
+    "gamma": 1.8,
+    "motion_weight": 0.3,
+    "regularization": 0.2,
+    "blend": [
+      0.25,
+      0.35,
+      0.4
+    ],
+    "validation_macro_f1": 0.6554192255033744,
+    "validation_accuracy": 0.6597222222222222
+  },
+  "original_validation_macro_f1": 0.5489177905733759,
+  "phase_validation_macro_f1": 0.6424875308989836,
+  "trials": [
+    {
+      "gamma": 0.65,
+      "motion_weight": 0,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.5970490504462057,
+      "validation_accuracy": 0.6006944444444444
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0,
+      "regularization": 0.025,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.6176504012748829,
+      "validation_accuracy": 0.6215277777777778
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0,
+      "regularization": 0.025,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.6251136179726594,
+      "validation_accuracy": 0.6284722222222222
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0,
+      "regularization": 0.025,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0,
+      "regularization": 0.025,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.6246352263673689,
+      "validation_accuracy": 0.6284722222222222
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0,
+      "regularization": 0.2,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.626668646571321,
+      "validation_accuracy": 0.6319444444444444
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0,
+      "regularization": 0.2,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.6300476691673631,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0,
+      "regularization": 0.2,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0,
+      "regularization": 0.2,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.3,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.6115334984444774,
+      "validation_accuracy": 0.6145833333333334
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.3,
+      "regularization": 0.025,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.6259920230083742,
+      "validation_accuracy": 0.6284722222222222
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.3,
+      "regularization": 0.025,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.6471146676242898,
+      "validation_accuracy": 0.6493055555555556
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.3,
+      "regularization": 0.025,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.3,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.3,
+      "regularization": 0.025,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.3,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.5994972929016728,
+      "validation_accuracy": 0.6041666666666666
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.3,
+      "regularization": 0.2,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.631815988518567,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.3,
+      "regularization": 0.2,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.6534787717185044,
+      "validation_accuracy": 0.65625
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.3,
+      "regularization": 0.2,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.3,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.3,
+      "regularization": 0.2,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.6,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.5919564238959579,
+      "validation_accuracy": 0.5972222222222222
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.6,
+      "regularization": 0.025,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.610448054778545,
+      "validation_accuracy": 0.6145833333333334
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.6,
+      "regularization": 0.025,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.6467280984018454,
+      "validation_accuracy": 0.6493055555555556
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.6,
+      "regularization": 0.025,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.6,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.6,
+      "regularization": 0.025,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.6,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.580562725831097,
+      "validation_accuracy": 0.5868055555555556
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.6,
+      "regularization": 0.2,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.605267716029063,
+      "validation_accuracy": 0.6111111111111112
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.6,
+      "regularization": 0.2,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.6502745995325555,
+      "validation_accuracy": 0.6527777777777778
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.6,
+      "regularization": 0.2,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.6,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 0.6,
+      "regularization": 0.2,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 1,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.4644263822184436,
+      "validation_accuracy": 0.46875
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 1,
+      "regularization": 0.025,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.4994474230904377,
+      "validation_accuracy": 0.5034722222222222
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 1,
+      "regularization": 0.025,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.6089759503543096,
+      "validation_accuracy": 0.6111111111111112
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 1,
+      "regularization": 0.025,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 1,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 1,
+      "regularization": 0.025,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 1,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.4632194723735385,
+      "validation_accuracy": 0.4652777777777778
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 1,
+      "regularization": 0.2,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.5187360292968494,
+      "validation_accuracy": 0.5208333333333334
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 1,
+      "regularization": 0.2,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.589538979961791,
+      "validation_accuracy": 0.5902777777777778
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 1,
+      "regularization": 0.2,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 1,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 0.65,
+      "motion_weight": 1,
+      "regularization": 0.2,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.6036472748160413,
+      "validation_accuracy": 0.6076388888888888
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0,
+      "regularization": 0.025,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.6099419577952415,
+      "validation_accuracy": 0.6145833333333334
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0,
+      "regularization": 0.025,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.6238925700222583,
+      "validation_accuracy": 0.6284722222222222
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0,
+      "regularization": 0.025,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0,
+      "regularization": 0.025,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.6101809960307001,
+      "validation_accuracy": 0.6145833333333334
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0,
+      "regularization": 0.2,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.6089878144673172,
+      "validation_accuracy": 0.6145833333333334
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0,
+      "regularization": 0.2,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.615739613948346,
+      "validation_accuracy": 0.6215277777777778
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0,
+      "regularization": 0.2,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0,
+      "regularization": 0.2,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.3,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.6214259285636098,
+      "validation_accuracy": 0.625
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.3,
+      "regularization": 0.025,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.6140566298730624,
+      "validation_accuracy": 0.6215277777777778
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.3,
+      "regularization": 0.025,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.6486413729513317,
+      "validation_accuracy": 0.6527777777777778
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.3,
+      "regularization": 0.025,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.3,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.3,
+      "regularization": 0.025,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.3,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.6228312580352543,
+      "validation_accuracy": 0.6284722222222222
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.3,
+      "regularization": 0.2,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.6373572225680387,
+      "validation_accuracy": 0.6458333333333334
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.3,
+      "regularization": 0.2,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.6554192255033744,
+      "validation_accuracy": 0.6597222222222222
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.3,
+      "regularization": 0.2,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.3,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.3,
+      "regularization": 0.2,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.6,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.5942074608426016,
+      "validation_accuracy": 0.6006944444444444
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.6,
+      "regularization": 0.025,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.6267722144746285,
+      "validation_accuracy": 0.6319444444444444
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.6,
+      "regularization": 0.025,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.6450119546713827,
+      "validation_accuracy": 0.6493055555555556
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.6,
+      "regularization": 0.025,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.6,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.6,
+      "regularization": 0.025,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.6,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.5864687112649117,
+      "validation_accuracy": 0.59375
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.6,
+      "regularization": 0.2,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.6250856188336452,
+      "validation_accuracy": 0.6319444444444444
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.6,
+      "regularization": 0.2,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.643970024234451,
+      "validation_accuracy": 0.6493055555555556
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.6,
+      "regularization": 0.2,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.6,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 0.6,
+      "regularization": 0.2,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 1,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.4478460143075571,
+      "validation_accuracy": 0.4548611111111111
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 1,
+      "regularization": 0.025,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.49034007765357696,
+      "validation_accuracy": 0.4965277777777778
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 1,
+      "regularization": 0.025,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.597640421811361,
+      "validation_accuracy": 0.6006944444444444
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 1,
+      "regularization": 0.025,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 1,
+      "regularization": 0.025,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 1,
+      "regularization": 0.025,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 1,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        0,
+        1
+      ],
+      "validation_macro_f1": 0.4487075415794415,
+      "validation_accuracy": 0.4548611111111111
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 1,
+      "regularization": 0.2,
+      "blend": [
+        0.15,
+        0.15,
+        0.7
+      ],
+      "validation_macro_f1": 0.5055050806894587,
+      "validation_accuracy": 0.5104166666666666
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 1,
+      "regularization": 0.2,
+      "blend": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "validation_macro_f1": 0.5818828147465693,
+      "validation_accuracy": 0.5868055555555556
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 1,
+      "regularization": 0.2,
+      "blend": [
+        0.5,
+        0.5,
+        0
+      ],
+      "validation_macro_f1": 0.6321689271053962,
+      "validation_accuracy": 0.6354166666666666
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 1,
+      "regularization": 0.2,
+      "blend": [
+        0,
+        1,
+        0
+      ],
+      "validation_macro_f1": 0.6424875308989836,
+      "validation_accuracy": 0.6423611111111112
+    },
+    {
+      "gamma": 1.8,
+      "motion_weight": 1,
+      "regularization": 0.2,
+      "blend": [
+        1,
+        0,
+        0
+      ],
+      "validation_macro_f1": 0.5489177905733759,
+      "validation_accuracy": 0.5590277777777778
+    }
+  ]
+}

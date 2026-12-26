@@ -1,0 +1,356 @@
+{
+  "model": "SmartCourt v3 pure-pose browser-native ensemble (shot_cnn + phase_cnn + body/biomech RBF)",
+  "validation": {
+    "correct": 196,
+    "total": 288,
+    "accuracy": 0.6805555555555556,
+    "macro_f1": 0.6756533415786544
+  },
+  "test": {
+    "correct": 261,
+    "total": 360,
+    "accuracy": 0.725,
+    "macro_f1": 0.7244404910176351
+  },
+  "baseline_browser_v2_test": {
+    "correct": 243,
+    "total": 360,
+    "accuracy": 0.675,
+    "macro_f1": 0.6699019656828756
+  },
+  "full_v2_python_test": {
+    "correct": 265,
+    "total": 360,
+    "accuracy": 0.7361111111111112,
+    "macro_f1": 0.736511947548785
+  },
+  "confusion_matrix": [
+    [
+      30,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      27,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      20,
+      3,
+      0,
+      0,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      4,
+      20,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      3,
+      8,
+      4
+    ],
+    [
+      0,
+      3,
+      0,
+      0,
+      0,
+      25,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      26,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      25,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      19,
+      3,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      19,
+      4,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      1,
+      0,
+      4,
+      16,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      7,
+      0,
+      0,
+      1,
+      0,
+      2,
+      1,
+      19
+    ]
+  ],
+  "per_class": {
+    "backhand": {
+      "precision": 0.8108108108108109,
+      "recall": 1.0,
+      "f1-score": 0.8955223880597015,
+      "support": 30.0
+    },
+    "backhand2hands": {
+      "precision": 0.84375,
+      "recall": 0.9,
+      "f1-score": 0.8709677419354839,
+      "support": 30.0
+    },
+    "backhand_slice": {
+      "precision": 0.8333333333333334,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.7407407407407407,
+      "support": 30.0
+    },
+    "backhand_volley": {
+      "precision": 0.8695652173913043,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.7547169811320755,
+      "support": 30.0
+    },
+    "flat_service": {
+      "precision": 0.42857142857142855,
+      "recall": 0.5,
+      "f1-score": 0.46153846153846156,
+      "support": 30.0
+    },
+    "forehand_flat": {
+      "precision": 0.8928571428571429,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8620689655172413,
+      "support": 30.0
+    },
+    "forehand_openstands": {
+      "precision": 0.7647058823529411,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.8125,
+      "support": 30.0
+    },
+    "forehand_slice": {
+      "precision": 0.6578947368421053,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.7352941176470589,
+      "support": 30.0
+    },
+    "forehand_volley": {
+      "precision": 0.7916666666666666,
+      "recall": 0.6333333333333333,
+      "f1-score": 0.7037037037037037,
+      "support": 30.0
+    },
+    "kick_service": {
+      "precision": 0.6129032258064516,
+      "recall": 0.6333333333333333,
+      "f1-score": 0.6229508196721312,
+      "support": 30.0
+    },
+    "slice_service": {
+      "precision": 0.5517241379310345,
+      "recall": 0.5333333333333333,
+      "f1-score": 0.5423728813559322,
+      "support": 30.0
+    },
+    "smash": {
+      "precision": 0.76,
+      "recall": 0.6333333333333333,
+      "f1-score": 0.6909090909090909,
+      "support": 30.0
+    },
+    "accuracy": 0.725,
+    "macro avg": {
+      "precision": 0.7348152152136017,
+      "recall": 0.725,
+      "f1-score": 0.7244404910176351,
+      "support": 360.0
+    },
+    "weighted avg": {
+      "precision": 0.7348152152136016,
+      "recall": 0.725,
+      "f1-score": 0.7244404910176352,
+      "support": 360.0
+    }
+  },
+  "reference_checks": {
+    "p2_foreflat_s1": {
+      "actual": "forehand_flat",
+      "predicted": "forehand_flat",
+      "scores": [
+        -0.11252,
+        0.978864,
+        0.336899,
+        -1.138859,
+        0.323307,
+        1.30382,
+        1.285901,
+        0.653317,
+        -0.814785,
+        -0.4725,
+        -1.005803,
+        -1.337643
+      ]
+    },
+    "p2_serkick_s1": {
+      "actual": "kick_service",
+      "predicted": "flat_service",
+      "scores": [
+        0.542541,
+        -0.953922,
+        -0.687103,
+        -1.03742,
+        1.9208,
+        -0.063756,
+        -0.217438,
+        -0.91926,
+        -0.838827,
+        1.149334,
+        0.237896,
+        0.867157
+      ]
+    },
+    "p26_backhand2h_s1": {
+      "actual": "backhand2hands",
+      "predicted": "forehand_openstands",
+      "scores": [
+        -0.121568,
+        1.106761,
+        -0.618826,
+        -0.045154,
+        -0.107598,
+        -0.380356,
+        2.38449,
+        -1.24388,
+        -0.991239,
+        -0.262927,
+        0.359012,
+        -0.078717
+      ]
+    }
+  },
+  "hyperparameters": {
+    "kernel_weights": [
+      0.3,
+      0.7
+    ],
+    "gamma": 2.0,
+    "regularization": 0.3,
+    "blend": [
+      0.15,
+      0.35,
+      0.5
+    ],
+    "desc_components": 140,
+    "bio_components": 100
+  },
+  "evaluation_scope": "Same 37/8/10 participant-disjoint THETIS split. Hyperparameters chosen strictly on the 8 validation players; evaluated once on the 10 held-out test players. Pure pose only (no optical flow), identical between offline THETIS poses and browser video upload."
+}

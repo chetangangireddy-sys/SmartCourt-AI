@@ -1,0 +1,25 @@
+# Dependencies & Python caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build & framework state
+site/.sites-checkout/dist/
+site/.sites-checkout/.next/
+site/.sites-checkout/.vinext/
+site/.sites-checkout/.wrangler/
+site/.sites-checkout/.sites-runtime/
+site/.sites-checkout/next-env.d.ts
+*.tsbuildinfo
+
+# Local secrets & environment files
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+
+# OS metadata
+.DS_Store

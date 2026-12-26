@@ -1,0 +1,42 @@
+[
+  {
+    "file": "p2_foreflat_s1.avi",
+    "dataset_label": "forehand_flat",
+    "status": "ok",
+    "detected_frame_fraction": 1.0,
+    "top_three": [
+      {
+        "stroke": "forehand_flat",
+        "softmax_score": 0.631218
+      },
+      {
+        "stroke": "forehand_openstands",
+        "softmax_score": 0.124922
+      },
+      {
+        "stroke": "backhand2hands",
+        "softmax_score": 0.115697
+      }
+    ]
+  },
+  {
+    "file": "p2_serkick_s1.avi",
+    "dataset_label": "kick_service",
+    "status": "ok",
+    "detected_frame_fraction": 1.0,
+    "top_three": [
+      {
+        "stroke": "kick_service",
+        "softmax_score": 0.495682
+      },
+      {
+        "stroke": "flat_service",
+        "softmax_score": 0.258462
+      },
+      {
+        "stroke": "smash",
+        "softmax_score": 0.126135
+      }
+    ]
+  }
+]

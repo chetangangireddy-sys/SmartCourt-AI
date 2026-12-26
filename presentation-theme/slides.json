@@ -1,0 +1,50 @@
+[
+  [
+    "SmartCourt",
+    "AI Assisted Tennis Coach",
+    "A training plan from your own tennis playstyle.",
+    "Start with the player, parent payer and the independent-practice problem."
+  ],
+  [
+    "A court and a phone are a starting point",
+    "North Texas juniors with limited regular coaching",
+    "Published lesson prices cited in the submitted deck are $90\u2013$125/hour. The proposed app price is $19.99/month. Actual willingness to pay still needs customer evidence.",
+    "Use the founder story briefly. Explain who pays and how the player practices today."
+  ],
+  [
+    "Show an actual input and output",
+    "One stroke, then a practical next step",
+    "Use a recorded THETIS example or an eligible short video. Choose solo, partner or group practice. Export the report and show saved history.",
+    "Let the judge choose the practice constraint. Use downloaded evidence if startup is slow."
+  ],
+  [
+    "265 of 360 strokes recognized",
+    "73.6% exact-stroke accuracy \u2022 macro F1 0.737",
+    "Original CNN: 239/360, 66.4%. Updated full model: 265/360, 73.6%. Slice serves improved from 2/30 to 14/30.",
+    "The full model combines temporal CNNs and video motion. The tablet model uses pose CNNs only and has a separate 67.5% result."
+  ],
+  [
+    "Show where the model struggles",
+    "12 labels across 10 test players",
+    "Same participant split as the previous release. Earlier errors informed development. New phone footage needs an independent test. Angle error, speed, placement and shot-choice targets remain open.",
+    "Point to the confusion matrix. Explain a real failure before the judge asks."
+  ],
+  [
+    "A local pilot resolves the business questions",
+    "Contact pool and customer evidence are different",
+    "Roughly 350 reachable contacts is an estimate. The deck scenario assumes 240 eligible players and 20% conversion. Record actual eligible offers, purchases and renewals.",
+    "Show the research form. State real counts only."
+  ],
+  [
+    "Profit depends on price, usage and fees",
+    "Planning scenario, not measured sales",
+    "$19.99 price \u2212 $5.70 direct cost = $14.29 contribution. At $25 monthly fixed cost, two accounts cover modeled monthly operations. Initial $174 budget recovery is separate.",
+    "Use the calculator to show zero customers, lower conversion and higher processing costs."
+  ],
+  [
+    "Support a measured local pilot",
+    "The next decision is repeat use and price acceptance",
+    "A defined customer, a working prototype and inspectable model outputs make the next test concrete. A small pilot should measure real phone performance, repeat use and purchases.",
+    "Invite questions. Keep roughly four minutes available within the 15-minute limit."
+  ]
+]
